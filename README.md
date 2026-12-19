@@ -61,7 +61,7 @@ i `data/embeddings/`, więc notebooki 02–04 trzeba uruchomić przynajmniej raz
 5. **Uzasadnienia** – dla każdego filmu lista powodów dla agenta.
 
 Wyniki na MovieLens (327 użytkowników testowych, top 10): nDCG@10 = 0,073, hit rate 37%
-(popularność: 0,023 / 12%, ręczne wagi: 0,030 / 19%). Szczegóły w `06` i `07`.
+(popularność: 0,023 / 12%, hybryda z ręcznymi wagami: 0,036 / 24%). Szczegóły w `06` i `07`.
 
 ### Użycie w kodzie
 ```python
