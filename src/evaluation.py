@@ -64,6 +64,7 @@ def split_users(ratings: pd.DataFrame, eval_pool: np.ndarray):
 
 
 def top_k(rec: MovieRecommender, scores, exclude_idx, eval_pool, k=K, use_diversify=False):
+    """10 filmów do polecenia"""
     scores = np.where(eval_pool, scores, -np.inf).astype(np.float64)
     scores[exclude_idx] = -np.inf
     if use_diversify:
@@ -75,6 +76,7 @@ def top_k(rec: MovieRecommender, scores, exclude_idx, eval_pool, k=K, use_divers
 
 
 def intra_list_diversity(rec: MovieRecommender, items) -> float:
+    """jak różnorodna jest lista"""
     e = rec.text_embeddings[items]
     n = len(items)
     return float(1 - ((e @ e.T).sum() - n) / (n * (n - 1)))
