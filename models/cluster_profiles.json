@@ -1,0 +1,282 @@
+{
+  "0": {
+    "size": 520,
+    "top_genres": [
+      "Documentary",
+      "Music",
+      "Drama",
+      "History"
+    ],
+    "top_keywords": [
+      "biography",
+      "documentary",
+      "sport",
+      "music",
+      "interview",
+      "economics",
+      "concert",
+      "nature"
+    ],
+    "examples": [
+      "Citizenfour (2014)",
+      "Amy (2015)",
+      "Bowling for Columbine (2002)",
+      "Blackfish (2013)",
+      "Jackass 3D (2010)"
+    ],
+    "avg_rating": 7.18,
+    "name": "Dokumenty"
+  },
+  "1": {
+    "size": 2743,
+    "top_genres": [
+      "Drama",
+      "Comedy",
+      "History",
+      "Music"
+    ],
+    "top_keywords": [
+      "biography",
+      "sport",
+      "friendship",
+      "sex",
+      "world war ii",
+      "teenager",
+      "suicide",
+      "musical"
+    ],
+    "examples": [
+      "Django Unchained (2012)",
+      "Fight Club (1999)",
+      "The Intouchables (2011)",
+      "The Grand Budapest Hotel (2014)",
+      "Schindler's List (1993)"
+    ],
+    "avg_rating": 6.68,
+    "name": "Dramaty (biograficzne, historyczne)"
+  },
+  "2": {
+    "size": 2077,
+    "top_genres": [
+      "Romance",
+      "Drama",
+      "Comedy",
+      "Music"
+    ],
+    "top_keywords": [
+      "love",
+      "sex",
+      "musical",
+      "wedding",
+      "marriage",
+      "teenager",
+      "friendship",
+      "nudity"
+    ],
+    "examples": [
+      "Forrest Gump (1994)",
+      "Titanic (1997)",
+      "Silver Linings Playbook (2012)",
+      "La La Land (2016)",
+      "Her (2013)"
+    ],
+    "avg_rating": 6.4,
+    "name": "Romanse i dramaty obyczajowe"
+  },
+  "3": {
+    "size": 1360,
+    "top_genres": [
+      "Thriller",
+      "Drama",
+      "Mystery",
+      "Crime"
+    ],
+    "top_keywords": [
+      "murder",
+      "suspense",
+      "violence",
+      "sex",
+      "revenge",
+      "police",
+      "detective",
+      "serial killer"
+    ],
+    "examples": [
+      "Inception (2010)",
+      "Shutter Island (2010)",
+      "The Revenant (2015)",
+      "Gone Girl (2014)",
+      "Se7en (1995)"
+    ],
+    "avg_rating": 6.25,
+    "name": "Thrillery psychologiczne i kryminały"
+  },
+  "4": {
+    "size": 1596,
+    "top_genres": [
+      "Crime",
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "top_keywords": [
+      "murder",
+      "police",
+      "violence",
+      "revenge",
+      "gangster",
+      "prison",
+      "suspense",
+      "robbery"
+    ],
+    "examples": [
+      "The Dark Knight (2008)",
+      "The Dark Knight Rises (2012)",
+      "Pulp Fiction (1994)",
+      "The Shawshank Redemption (1994)",
+      "Batman Begins (2005)"
+    ],
+    "avg_rating": 6.27,
+    "name": "Kino gangsterskie i kryminalne akcji"
+  },
+  "5": {
+    "size": 1124,
+    "top_genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller",
+      "Adventure"
+    ],
+    "top_keywords": [
+      "dystopia",
+      "alien",
+      "future",
+      "superhero",
+      "monster",
+      "post-apocalyptic",
+      "scientist",
+      "time travel"
+    ],
+    "examples": [
+      "Avatar (2009)",
+      "The Avengers (2012)",
+      "Interstellar (2014)",
+      "Guardians of the Galaxy (2014)",
+      "The Hunger Games (2012)"
+    ],
+    "avg_rating": 5.9,
+    "name": "Sci-fi i superbohaterowie"
+  },
+  "6": {
+    "size": 1169,
+    "top_genres": [
+      "Family",
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "top_keywords": [
+      "magic",
+      "musical",
+      "dog",
+      "animation",
+      "holiday",
+      "christmas",
+      "fairy tale",
+      "friendship"
+    ],
+    "examples": [
+      "The Hobbit: An Unexpected Journey (2012)",
+      "Harry Potter and the Philosopher's Stone (2001)",
+      "Up (2009)",
+      "Inside Out (2015)",
+      "Despicable Me (2010)"
+    ],
+    "avg_rating": 6.28,
+    "name": "Familijne, animacje i fantasy"
+  },
+  "7": {
+    "size": 1710,
+    "top_genres": [
+      "Horror",
+      "Thriller",
+      "Mystery",
+      "Drama"
+    ],
+    "top_keywords": [
+      "murder",
+      "violence",
+      "gore",
+      "blood",
+      "zombie",
+      "vampire",
+      "slasher",
+      "supernatural"
+    ],
+    "examples": [
+      "Split (2016)",
+      "The Shining (1980)",
+      "Zombieland (2009)",
+      "Hansel & Gretel: Witch Hunters (2013)",
+      "The Conjuring (2013)"
+    ],
+    "avg_rating": 5.61,
+    "name": "Horrory"
+  },
+  "8": {
+    "size": 1860,
+    "top_genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Family"
+    ],
+    "top_keywords": [
+      "sport",
+      "high school",
+      "stand-up comedy",
+      "sex",
+      "musical",
+      "teenager",
+      "friendship",
+      "wedding"
+    ],
+    "examples": [
+      "The Hangover (2009)",
+      "Ted (2012)",
+      "The Truman Show (1998)",
+      "Birdman (2014)",
+      "The Hangover Part II (2011)"
+    ],
+    "avg_rating": 6.04,
+    "name": "Komedie"
+  },
+  "9": {
+    "size": 1445,
+    "top_genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "top_keywords": [
+      "martial arts",
+      "world war ii",
+      "revenge",
+      "violence",
+      "soldier",
+      "japan",
+      "war",
+      "fight"
+    ],
+    "examples": [
+      "Deadpool (2016)",
+      "The Lord of the Rings: The Fellowship of the Ring (2001)",
+      "The Lord of the Rings: The Return of the King (2003)",
+      "Skyfall (2012)",
+      "The Lord of the Rings: The Two Towers (2002)"
+    ],
+    "avg_rating": 6.27,
+    "name": "Akcja i przygoda"
+  }
+}

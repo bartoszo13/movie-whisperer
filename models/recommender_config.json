@@ -1,0 +1,103 @@
+{
+  "mood_genres": {
+    "wesoły": [
+      "Comedy",
+      "Animation",
+      "Family",
+      "Adventure"
+    ],
+    "romantyczny": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "trzymający w napięciu": [
+      "Thriller",
+      "Crime",
+      "Mystery",
+      "Action"
+    ],
+    "straszny": [
+      "Horror",
+      "Thriller"
+    ],
+    "refleksyjny": [
+      "Drama",
+      "History",
+      "War",
+      "Documentary"
+    ],
+    "przygodowy": [
+      "Adventure",
+      "Fantasy",
+      "Science Fiction",
+      "Action"
+    ]
+  },
+  "company_rules": {
+    "sam": {
+      "boost": [],
+      "exclude": [],
+      "require_any": []
+    },
+    "partner": {
+      "boost": [
+        "Romance",
+        "Comedy"
+      ],
+      "exclude": [],
+      "require_any": []
+    },
+    "znajomi": {
+      "boost": [
+        "Comedy",
+        "Action",
+        "Horror"
+      ],
+      "exclude": [],
+      "require_any": []
+    },
+    "rodzina": {
+      "boost": [
+        "Family",
+        "Animation"
+      ],
+      "exclude": [
+        "Horror",
+        "Thriller",
+        "Crime",
+        "War"
+      ],
+      "require_any": [
+        "Family"
+      ]
+    }
+  },
+  "time_max_runtime": {
+    "krótko": 100,
+    "standardowo": 130,
+    "bez limitu": null
+  },
+  "weights": {
+    "similarity": 0.3,
+    "genre": 0.25,
+    "quality": 0.4,
+    "cluster": 0.05
+  },
+  "weights_cold_start": {
+    "similarity": 0.0,
+    "genre": 0.6,
+    "quality": 0.4,
+    "cluster": 0.0
+  },
+  "quality": {
+    "C": 6.264662906946936,
+    "m": 65.0,
+    "lo": 3.3050057202806498,
+    "hi": 8.846147505442907
+  },
+  "max_per_cluster": 3,
+  "min_runtime": 60,
+  "min_rating": 5.5,
+  "pool": 300
+}

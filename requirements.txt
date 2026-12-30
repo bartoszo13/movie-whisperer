@@ -1,3 +1,19 @@
-# Zależności projektu Movie whisperer.
-# Lista zostanie uzupełniona po wyborze technologii.
-# Instalacja: pip install -r requirements.txt
+# Python 3.13 (model K-Means w models/kmeans.pkl zapisano scikit-learn 1.9.1 –
+# inna wersja scikit-learn może go nie wczytać poprawnie)
+
+# dane i analiza
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# uczenie maszynowe
+scikit-learn==1.9.1
+joblib==1.5.3
+torch==2.9.1
+sentence-transformers==6.3.0
+transformers==5.24.0
+
+# notebooki
+ipykernel==7.2.0
